@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T23:25:01Z",
+  "updated_at": "2026-12-01T07:58:53Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 17966,
-  "citations_recent5y": 14496,
+  "citations_total": 17970,
+  "citations_recent5y": 14500,
   "h_index": 36,
   "i10_index": 39,
   "citations_history": [
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3002
+      "count": 3006
     }
   ],
   "papers": [
@@ -254,6 +254,12 @@
       "scholar_link": "https://doi.org/10.1016/j.mattod.2020.01.019"
     },
     {
+      "title": "Microstrain Alleviation in High-Energy Ni-Rich NCMA Cathode for Long Battery Life",
+      "year": 2020,
+      "citations": 137,
+      "scholar_link": "https://doi.org/10.1021/acsenergylett.0c02281"
+    },
+    {
       "title": "Understanding the Capacity Fading Mechanisms of O3‐Type Na[Ni0.5Mn0.5]O2 Cathode for Sodium‐Ion Batteries",
       "year": 2020,
       "citations": 201,
@@ -264,12 +270,6 @@
       "year": 2020,
       "citations": 179,
       "scholar_link": "https://doi.org/10.1002/aenm.202000495"
-    },
-    {
-      "title": "Microstrain Alleviation in High-Energy Ni-Rich NCMA Cathode for Long Battery Life",
-      "year": 2020,
-      "citations": 137,
-      "scholar_link": "https://doi.org/10.1021/acsenergylett.0c02281"
     },
     {
       "title": "Sodium‐Ion Batteries: Understanding the Capacity Fading Mechanisms of O3‐Type Na[Ni 0.5 Mn 0.5]O 2 Cathode for Sodium‐Ion Batteries (Adv. Energy Mater. 37/2020)",
@@ -298,7 +298,7 @@
     {
       "title": "Microstructure‐Controlled Ni‐Rich Cathode Material by Microscale Compositional Partition for Next‐Generation Electric Vehicles",
       "year": 2019,
-      "citations": 325,
+      "citations": 326,
       "scholar_link": "https://doi.org/10.1002/aenm.201803902"
     },
     {
@@ -358,7 +358,7 @@
     {
       "title": "Capacity Fading of Ni-Rich Li[Ni x Co y Mn 1– x – y]O 2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": 2018,
-      "citations": 1727,
+      "citations": 1728,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b05269"
     },
     {
