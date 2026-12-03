@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02T14:42:32Z",
+  "updated_at": "2026-12-03T19:12:05Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 17986,
-  "citations_recent5y": 14516,
+  "citations_total": 18016,
+  "citations_recent5y": 14554,
   "h_index": 36,
   "i10_index": 39,
   "citations_history": [
@@ -21,19 +21,19 @@
     },
     {
       "year": 2020,
-      "count": 1088
+      "count": 1086
     },
     {
       "year": 2021,
-      "count": 1706
+      "count": 1700
     },
     {
       "year": 2022,
-      "count": 2298
+      "count": 2304
     },
     {
       "year": 2023,
-      "count": 2668
+      "count": 2670
     },
     {
       "year": 2024,
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3022
+      "count": 3052
     }
   ],
   "papers": [
@@ -94,7 +94,7 @@
     {
       "title": "Ni-Rich Li[Ni x Mn y Co 1– x – y]O 2 Single Crystals as Superior Fast Charge Cathodes for Lithium-Ion Batteries",
       "year": 2025,
-      "citations": 26,
+      "citations": 27,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.5c00736"
     },
     {
@@ -118,19 +118,19 @@
     {
       "title": "Ni-rich layered cathodes for lithium-ion batteries: From challenges to the future",
       "year": 2023,
-      "citations": 296,
+      "citations": 297,
       "scholar_link": "https://doi.org/10.1016/j.ensm.2023.102969"
     },
     {
       "title": "Near-surface reconstruction in Ni-rich layered cathodes for high-performance lithium-ion batteries",
       "year": 2023,
-      "citations": 296,
+      "citations": 297,
       "scholar_link": "https://doi.org/10.1038/s41560-023-01403-8"
     },
     {
       "title": "Long-Lasting Ni-Rich NCMA Cathodes via Simultaneous Microstructural Refinement and Surface Modification",
       "year": 2023,
-      "citations": 139,
+      "citations": 140,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.3c00083"
     },
     {
@@ -142,7 +142,7 @@
     {
       "title": "Multi‐Physical Field Simulation: A Powerful Tool for Accelerating Exploration of High‐Energy‐Density Rechargeable Lithium Batteries",
       "year": 2023,
-      "citations": 31,
+      "citations": 32,
       "scholar_link": "https://doi.org/10.1002/aenm.202301708"
     },
     {
@@ -154,7 +154,7 @@
     {
       "title": "Morphology-Dependent Battery Performance of Ni-Rich Layered Cathodes: Single-Crystal versus Refined Polycrystal",
       "year": 2022,
-      "citations": 120,
+      "citations": 121,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.2c01670"
     },
     {
@@ -196,7 +196,7 @@
     {
       "title": "Capacity Fading Mechanisms in Ni-Rich Single-Crystal NCM Cathodes",
       "year": 2021,
-      "citations": 665,
+      "citations": 666,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.1c01089"
     },
     {
@@ -244,13 +244,13 @@
     {
       "title": "Beyond Doping and Coating: Prospective Strategies for Stable High-Capacity Layered Ni-Rich Cathodes",
       "year": 2020,
-      "citations": 518,
+      "citations": 519,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.0c00191"
     },
     {
       "title": "A highly stabilized Ni-rich NCA cathode for high-energy lithium-ion batteries",
       "year": 2020,
-      "citations": 272,
+      "citations": 274,
       "scholar_link": "https://doi.org/10.1016/j.mattod.2020.01.019"
     },
     {
@@ -292,7 +292,7 @@
     {
       "title": "Degradation Mechanism of Ni-Enriched NCA Cathode for Lithium Batteries: Are Microcracks Really Critical?",
       "year": 2019,
-      "citations": 445,
+      "citations": 447,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.9b00733"
     },
     {
@@ -358,7 +358,7 @@
     {
       "title": "Capacity Fading of Ni-Rich Li[Ni x Co y Mn 1– x – y]O 2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": 2018,
-      "citations": 1729,
+      "citations": 1732,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b05269"
     },
     {
