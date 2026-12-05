@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03T19:12:05Z",
+  "updated_at": "2026-12-05T00:17:08Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18016,
-  "citations_recent5y": 14554,
+  "citations_total": 18028,
+  "citations_recent5y": 14566,
   "h_index": 36,
   "i10_index": 39,
   "citations_history": [
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3052
+      "count": 3064
     }
   ],
   "papers": [
@@ -116,16 +116,16 @@
       "scholar_link": "https://doi.org/10.1149/ma2024-012231mtgabs"
     },
     {
+      "title": "Near-surface reconstruction in Ni-rich layered cathodes for high-performance lithium-ion batteries",
+      "year": 2023,
+      "citations": 299,
+      "scholar_link": "https://doi.org/10.1038/s41560-023-01403-8"
+    },
+    {
       "title": "Ni-rich layered cathodes for lithium-ion batteries: From challenges to the future",
       "year": 2023,
       "citations": 297,
       "scholar_link": "https://doi.org/10.1016/j.ensm.2023.102969"
-    },
-    {
-      "title": "Near-surface reconstruction in Ni-rich layered cathodes for high-performance lithium-ion batteries",
-      "year": 2023,
-      "citations": 297,
-      "scholar_link": "https://doi.org/10.1038/s41560-023-01403-8"
     },
     {
       "title": "Long-Lasting Ni-Rich NCMA Cathodes via Simultaneous Microstructural Refinement and Surface Modification",
@@ -148,7 +148,7 @@
     {
       "title": "Hierarchical O3/P2 heterostructured cathode materials for advanced sodium-ion batteries",
       "year": 2022,
-      "citations": 208,
+      "citations": 209,
       "scholar_link": "https://doi.org/10.1016/j.ensm.2022.02.043"
     },
     {
@@ -208,7 +208,7 @@
     {
       "title": "Microstructure-optimized concentration-gradient NCM cathode for long-life Li-ion batteries",
       "year": 2021,
-      "citations": 139,
+      "citations": 140,
       "scholar_link": "https://doi.org/10.1016/j.mattod.2021.11.018"
     },
     {
@@ -226,7 +226,7 @@
     {
       "title": "High-Energy Cathodes via Precision Microstructure Tailoring for Next-Generation Electric Vehicles",
       "year": 2021,
-      "citations": 111,
+      "citations": 112,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.1c02281"
     },
     {
@@ -244,7 +244,7 @@
     {
       "title": "Beyond Doping and Coating: Prospective Strategies for Stable High-Capacity Layered Ni-Rich Cathodes",
       "year": 2020,
-      "citations": 519,
+      "citations": 520,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.0c00191"
     },
     {
