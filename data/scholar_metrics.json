@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T00:17:08Z",
+  "updated_at": "2026-12-05T23:31:37Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18028,
-  "citations_recent5y": 14566,
+  "citations_total": 18042,
+  "citations_recent5y": 14580,
   "h_index": 36,
   "i10_index": 39,
   "citations_history": [
@@ -37,7 +37,7 @@
     },
     {
       "year": 2024,
-      "count": 3162
+      "count": 3166
     },
     {
       "year": 2025,
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3064
+      "count": 3074
     }
   ],
   "papers": [
@@ -118,7 +118,7 @@
     {
       "title": "Near-surface reconstruction in Ni-rich layered cathodes for high-performance lithium-ion batteries",
       "year": 2023,
-      "citations": 299,
+      "citations": 300,
       "scholar_link": "https://doi.org/10.1038/s41560-023-01403-8"
     },
     {
@@ -196,7 +196,7 @@
     {
       "title": "Capacity Fading Mechanisms in Ni-Rich Single-Crystal NCM Cathodes",
       "year": 2021,
-      "citations": 666,
+      "citations": 668,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.1c01089"
     },
     {
@@ -214,7 +214,7 @@
     {
       "title": "Optimized Ni‐Rich NCMA Cathode for Electric Vehicle Batteries",
       "year": 2021,
-      "citations": 135,
+      "citations": 136,
       "scholar_link": "https://doi.org/10.1002/aenm.202003767"
     },
     {
@@ -298,7 +298,7 @@
     {
       "title": "Microstructure‐Controlled Ni‐Rich Cathode Material by Microscale Compositional Partition for Next‐Generation Electric Vehicles",
       "year": 2019,
-      "citations": 326,
+      "citations": 327,
       "scholar_link": "https://doi.org/10.1002/aenm.201803902"
     },
     {
@@ -358,7 +358,7 @@
     {
       "title": "Capacity Fading of Ni-Rich Li[Ni x Co y Mn 1– x – y]O 2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": 2018,
-      "citations": 1732,
+      "citations": 1734,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b05269"
     },
     {
