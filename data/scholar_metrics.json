@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T23:31:37Z",
+  "updated_at": "2026-12-06T23:41:30Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18042,
-  "citations_recent5y": 14580,
+  "citations_total": 18044,
+  "citations_recent5y": 14582,
   "h_index": 36,
   "i10_index": 39,
   "citations_history": [
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3074
+      "count": 3076
     }
   ],
   "papers": [
@@ -226,7 +226,7 @@
     {
       "title": "High-Energy Cathodes via Precision Microstructure Tailoring for Next-Generation Electric Vehicles",
       "year": 2021,
-      "citations": 112,
+      "citations": 113,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.1c02281"
     },
     {
