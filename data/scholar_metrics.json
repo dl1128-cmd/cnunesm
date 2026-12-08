@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T23:41:30Z",
+  "updated_at": "2026-12-08T05:50:10Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18044,
-  "citations_recent5y": 14582,
+  "citations_total": 18050,
+  "citations_recent5y": 14586,
   "h_index": 36,
   "i10_index": 39,
   "citations_history": [
@@ -21,7 +21,7 @@
     },
     {
       "year": 2020,
-      "count": 1086
+      "count": 1088
     },
     {
       "year": 2021,
@@ -29,7 +29,7 @@
     },
     {
       "year": 2022,
-      "count": 2304
+      "count": 2306
     },
     {
       "year": 2023,
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3076
+      "count": 3078
     }
   ],
   "papers": [
@@ -292,7 +292,7 @@
     {
       "title": "Degradation Mechanism of Ni-Enriched NCA Cathode for Lithium Batteries: Are Microcracks Really Critical?",
       "year": 2019,
-      "citations": 447,
+      "citations": 448,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.9b00733"
     },
     {
@@ -304,7 +304,7 @@
     {
       "title": "Suppressing detrimental phase transitions via tungsten doping of LiNiO 2 cathode for next-generation lithium-ion batteries",
       "year": 2019,
-      "citations": 280,
+      "citations": 281,
       "scholar_link": "https://doi.org/10.1039/c9ta06402h"
     },
     {
@@ -364,7 +364,7 @@
     {
       "title": "Extracting maximum capacity from Ni-rich Li[Ni 0.95 Co 0.025 Mn 0.025]O 2 cathodes for high-energy-density lithium-ion batteries",
       "year": 2018,
-      "citations": 271,
+      "citations": 272,
       "scholar_link": "https://doi.org/10.1039/c7ta11346c"
     },
     {
