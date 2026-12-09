@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08T05:50:10Z",
+  "updated_at": "2026-12-09T02:57:55Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18050,
-  "citations_recent5y": 14586,
+  "citations_total": 18054,
+  "citations_recent5y": 14590,
   "h_index": 36,
   "i10_index": 39,
   "citations_history": [
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3078
+      "count": 3082
     }
   ],
   "papers": [
@@ -56,16 +56,16 @@
       "scholar_link": "https://doi.org/10.1016/j.esen.2026.100114"
     },
     {
+      "title": "Hierarchical Conducting Bridging Network for Accelerated Charge Transport and Structural Stabilization of Li‐Mn‐Rich Cathodes",
+      "year": 2026,
+      "citations": 1,
+      "scholar_link": "https://doi.org/10.1002/bte2.70135"
+    },
+    {
       "title": "Ultrathin Aluminum–Air Batteries via Hygroscopic Electrolytes for Continuous Operation of Imperceptible On‐Skin Electronics",
       "year": 2026,
       "citations": 1,
       "scholar_link": "https://doi.org/10.1002/aenm.71309"
-    },
-    {
-      "title": "Hierarchical Conducting Bridging Network for Accelerated Charge Transport and Structural Stabilization of Li‐Mn‐Rich Cathodes",
-      "year": 2026,
-      "citations": 0,
-      "scholar_link": "https://doi.org/10.1002/bte2.70135"
     },
     {
       "title": "Understanding Residual Lithium Compounds in Layered Cathodes for Li-Ion Batteries",
@@ -196,7 +196,7 @@
     {
       "title": "Capacity Fading Mechanisms in Ni-Rich Single-Crystal NCM Cathodes",
       "year": 2021,
-      "citations": 668,
+      "citations": 669,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.1c01089"
     },
     {
