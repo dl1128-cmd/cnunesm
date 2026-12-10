@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T02:57:55Z",
+  "updated_at": "2026-12-10T07:11:42Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18054,
-  "citations_recent5y": 14590,
+  "citations_total": 18062,
+  "citations_recent5y": 14600,
   "h_index": 36,
   "i10_index": 39,
   "citations_history": [
@@ -25,15 +25,15 @@
     },
     {
       "year": 2021,
-      "count": 1700
+      "count": 1698
     },
     {
       "year": 2022,
-      "count": 2306
+      "count": 2304
     },
     {
       "year": 2023,
-      "count": 2670
+      "count": 2674
     },
     {
       "year": 2024,
@@ -41,11 +41,11 @@
     },
     {
       "year": 2025,
-      "count": 3366
+      "count": 3368
     },
     {
       "year": 2026,
-      "count": 3082
+      "count": 3088
     }
   ],
   "papers": [
@@ -88,7 +88,7 @@
     {
       "title": "Single-Crystal vs Polycrystalline Cathodes for Lithium-Ion Batteries",
       "year": 2025,
-      "citations": 114,
+      "citations": 115,
       "scholar_link": "https://doi.org/10.1021/acs.chemrev.5c00441"
     },
     {
@@ -166,7 +166,7 @@
     {
       "title": "Intrinsic weaknesses of Co-free Ni–Mn layered cathodes for electric vehicles",
       "year": 2022,
-      "citations": 59,
+      "citations": 60,
       "scholar_link": "https://doi.org/10.1016/j.mattod.2022.03.005"
     },
     {
@@ -298,7 +298,7 @@
     {
       "title": "Microstructure‐Controlled Ni‐Rich Cathode Material by Microscale Compositional Partition for Next‐Generation Electric Vehicles",
       "year": 2019,
-      "citations": 327,
+      "citations": 328,
       "scholar_link": "https://doi.org/10.1002/aenm.201803902"
     },
     {
@@ -358,7 +358,7 @@
     {
       "title": "Capacity Fading of Ni-Rich Li[Ni x Co y Mn 1– x – y]O 2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": 2018,
-      "citations": 1734,
+      "citations": 1735,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b05269"
     },
     {
