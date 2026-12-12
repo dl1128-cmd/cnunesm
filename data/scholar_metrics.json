@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T08:42:16Z",
+  "updated_at": "2026-12-12T08:59:01Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18090,
-  "citations_recent5y": 14624,
-  "h_index": 36,
+  "citations_total": 18074,
+  "citations_recent5y": 14612,
+  "h_index": 35,
   "i10_index": 39,
   "citations_history": [
     {
@@ -25,27 +25,27 @@
     },
     {
       "year": 2021,
-      "count": 1698
+      "count": 1694
     },
     {
       "year": 2022,
-      "count": 2304
+      "count": 2296
     },
     {
       "year": 2023,
-      "count": 2674
+      "count": 2672
     },
     {
       "year": 2024,
-      "count": 3166
+      "count": 3156
     },
     {
       "year": 2025,
-      "count": 3368
+      "count": 3356
     },
     {
       "year": 2026,
-      "count": 3112
+      "count": 3132
     }
   ],
   "papers": [
@@ -106,7 +106,7 @@
     {
       "title": "Nano-rods in Ni-rich layered cathodes for practical batteries",
       "year": 2024,
-      "citations": 116,
+      "citations": 117,
       "scholar_link": "https://doi.org/10.1039/d3cs01110k"
     },
     {
@@ -118,7 +118,7 @@
     {
       "title": "Near-surface reconstruction in Ni-rich layered cathodes for high-performance lithium-ion batteries",
       "year": 2023,
-      "citations": 301,
+      "citations": 302,
       "scholar_link": "https://doi.org/10.1038/s41560-023-01403-8"
     },
     {
@@ -148,7 +148,7 @@
     {
       "title": "Hierarchical O3/P2 heterostructured cathode materials for advanced sodium-ion batteries",
       "year": 2022,
-      "citations": 209,
+      "citations": 208,
       "scholar_link": "https://doi.org/10.1016/j.ensm.2022.02.043"
     },
     {
@@ -160,7 +160,7 @@
     {
       "title": "Structural Stability of Single-Crystalline Ni-Rich Layered Cathode upon Delithiation",
       "year": 2022,
-      "citations": 92,
+      "citations": 91,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.2c01521"
     },
     {
@@ -178,7 +178,7 @@
     {
       "title": "All-solid-state lithium batteries featuring hybrid electrolytes based on Li+ ion-conductive Li7La3Zr2O12 framework and full-concentration gradient Ni-rich NCM cathode",
       "year": 2022,
-      "citations": 36,
+      "citations": 35,
       "scholar_link": "https://doi.org/10.1016/j.cej.2022.138043"
     },
     {
@@ -196,7 +196,7 @@
     {
       "title": "Capacity Fading Mechanisms in Ni-Rich Single-Crystal NCM Cathodes",
       "year": 2021,
-      "citations": 674,
+      "citations": 679,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.1c01089"
     },
     {
@@ -250,7 +250,7 @@
     {
       "title": "A highly stabilized Ni-rich NCA cathode for high-energy lithium-ion batteries",
       "year": 2020,
-      "citations": 274,
+      "citations": 273,
       "scholar_link": "https://doi.org/10.1016/j.mattod.2020.01.019"
     },
     {
@@ -268,7 +268,7 @@
     {
       "title": "Microstrain Alleviation in High-Energy Ni-Rich NCMA Cathode for Long Battery Life",
       "year": 2020,
-      "citations": 137,
+      "citations": 139,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.0c02281"
     },
     {
@@ -292,19 +292,19 @@
     {
       "title": "Degradation Mechanism of Ni-Enriched NCA Cathode for Lithium Batteries: Are Microcracks Really Critical?",
       "year": 2019,
-      "citations": 450,
+      "citations": 449,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.9b00733"
     },
     {
       "title": "Microstructure‐Controlled Ni‐Rich Cathode Material by Microscale Compositional Partition for Next‐Generation Electric Vehicles",
       "year": 2019,
-      "citations": 329,
+      "citations": 328,
       "scholar_link": "https://doi.org/10.1002/aenm.201803902"
     },
     {
       "title": "Suppressing detrimental phase transitions via tungsten doping of LiNiO 2 cathode for next-generation lithium-ion batteries",
       "year": 2019,
-      "citations": 281,
+      "citations": 279,
       "scholar_link": "https://doi.org/10.1039/c9ta06402h"
     },
     {
@@ -322,7 +322,7 @@
     {
       "title": "Li[Ni 0.9 Co 0.09 W 0.01]O 2: A New Type of Layered Oxide Cathode with High Cycling Stability",
       "year": 2019,
-      "citations": 173,
+      "citations": 174,
       "scholar_link": "https://doi.org/10.1002/aenm.201902698"
     },
     {
@@ -358,7 +358,7 @@
     {
       "title": "Capacity Fading of Ni-Rich Li[Ni x Co y Mn 1– x – y]O 2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": 2018,
-      "citations": 1737,
+      "citations": 1734,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b05269"
     },
     {
@@ -376,7 +376,7 @@
     {
       "title": "Microstructural Degradation of Ni‐Rich Li[Ni x Co y Mn 1 −x−y]O 2 Cathodes During Accelerated Calendar Aging",
       "year": 2018,
-      "citations": 159,
+      "citations": 161,
       "scholar_link": "https://doi.org/10.1002/smll.201803179"
     },
     {
@@ -406,7 +406,7 @@
     {
       "title": "High-Energy Ni-Rich Li[Ni x Co y Mn 1 –x–y]O 2 Cathodes via Compositional Partitioning for Next-Generation Electric Vehicles",
       "year": 2017,
-      "citations": 260,
+      "citations": 259,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b04047"
     },
     {
