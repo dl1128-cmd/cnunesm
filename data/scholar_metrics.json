@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T08:59:01Z",
+  "updated_at": "2026-12-13T07:08:11Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18074,
-  "citations_recent5y": 14612,
+  "citations_total": 18116,
+  "citations_recent5y": 14652,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -25,7 +25,7 @@
     },
     {
       "year": 2021,
-      "count": 1694
+      "count": 1696
     },
     {
       "year": 2022,
@@ -41,11 +41,11 @@
     },
     {
       "year": 2025,
-      "count": 3356
+      "count": 3358
     },
     {
       "year": 2026,
-      "count": 3132
+      "count": 3170
     }
   ],
   "papers": [
@@ -202,7 +202,7 @@
     {
       "title": "Reducing cobalt from lithium-ion batteries for the electric vehicle era",
       "year": 2021,
-      "citations": 357,
+      "citations": 358,
       "scholar_link": "https://doi.org/10.1039/d0ee03581e"
     },
     {
@@ -250,7 +250,7 @@
     {
       "title": "A highly stabilized Ni-rich NCA cathode for high-energy lithium-ion batteries",
       "year": 2020,
-      "citations": 273,
+      "citations": 274,
       "scholar_link": "https://doi.org/10.1016/j.mattod.2020.01.019"
     },
     {
@@ -292,13 +292,13 @@
     {
       "title": "Degradation Mechanism of Ni-Enriched NCA Cathode for Lithium Batteries: Are Microcracks Really Critical?",
       "year": 2019,
-      "citations": 449,
+      "citations": 450,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.9b00733"
     },
     {
       "title": "Microstructure‐Controlled Ni‐Rich Cathode Material by Microscale Compositional Partition for Next‐Generation Electric Vehicles",
       "year": 2019,
-      "citations": 328,
+      "citations": 330,
       "scholar_link": "https://doi.org/10.1002/aenm.201803902"
     },
     {
@@ -322,7 +322,7 @@
     {
       "title": "Li[Ni 0.9 Co 0.09 W 0.01]O 2: A New Type of Layered Oxide Cathode with High Cycling Stability",
       "year": 2019,
-      "citations": 174,
+      "citations": 176,
       "scholar_link": "https://doi.org/10.1002/aenm.201902698"
     },
     {
@@ -358,13 +358,13 @@
     {
       "title": "Capacity Fading of Ni-Rich Li[Ni x Co y Mn 1– x – y]O 2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": 2018,
-      "citations": 1734,
+      "citations": 1739,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b05269"
     },
     {
       "title": "Extracting maximum capacity from Ni-rich Li[Ni 0.95 Co 0.025 Mn 0.025]O 2 cathodes for high-energy-density lithium-ion batteries",
       "year": 2018,
-      "citations": 272,
+      "citations": 273,
       "scholar_link": "https://doi.org/10.1039/c7ta11346c"
     },
     {
