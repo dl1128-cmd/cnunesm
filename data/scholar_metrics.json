@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T07:14:33Z",
+  "updated_at": "2026-12-15T13:31:23Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18116,
-  "citations_recent5y": 14652,
+  "citations_total": 18128,
+  "citations_recent5y": 14664,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3170
+      "count": 3182
     }
   ],
   "papers": [
@@ -88,7 +88,7 @@
     {
       "title": "Single-Crystal vs Polycrystalline Cathodes for Lithium-Ion Batteries",
       "year": 2025,
-      "citations": 116,
+      "citations": 117,
       "scholar_link": "https://doi.org/10.1021/acs.chemrev.5c00441"
     },
     {
@@ -100,7 +100,7 @@
     {
       "title": "Nanorod Cathodes: A Solution for Polycrystalline Cathodes in Next-Generation Lithium Batteries",
       "year": 2025,
-      "citations": 8,
+      "citations": 9,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.5c02646"
     },
     {
@@ -202,7 +202,7 @@
     {
       "title": "Reducing cobalt from lithium-ion batteries for the electric vehicle era",
       "year": 2021,
-      "citations": 358,
+      "citations": 359,
       "scholar_link": "https://doi.org/10.1039/d0ee03581e"
     },
     {
@@ -292,13 +292,13 @@
     {
       "title": "Degradation Mechanism of Ni-Enriched NCA Cathode for Lithium Batteries: Are Microcracks Really Critical?",
       "year": 2019,
-      "citations": 450,
+      "citations": 451,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.9b00733"
     },
     {
       "title": "Microstructure‐Controlled Ni‐Rich Cathode Material by Microscale Compositional Partition for Next‐Generation Electric Vehicles",
       "year": 2019,
-      "citations": 330,
+      "citations": 331,
       "scholar_link": "https://doi.org/10.1002/aenm.201803902"
     },
     {
@@ -322,7 +322,7 @@
     {
       "title": "Li[Ni 0.9 Co 0.09 W 0.01]O 2: A New Type of Layered Oxide Cathode with High Cycling Stability",
       "year": 2019,
-      "citations": 176,
+      "citations": 177,
       "scholar_link": "https://doi.org/10.1002/aenm.201902698"
     },
     {
