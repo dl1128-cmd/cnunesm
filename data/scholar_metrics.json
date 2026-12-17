@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T23:37:39Z",
+  "updated_at": "2026-12-17T21:34:17Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18128,
-  "citations_recent5y": 14664,
+  "citations_total": 18132,
+  "citations_recent5y": 14668,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -33,7 +33,7 @@
     },
     {
       "year": 2023,
-      "count": 2672
+      "count": 2674
     },
     {
       "year": 2024,
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3182
+      "count": 3184
     }
   ],
   "papers": [
@@ -196,7 +196,7 @@
     {
       "title": "Capacity Fading Mechanisms in Ni-Rich Single-Crystal NCM Cathodes",
       "year": 2021,
-      "citations": 679,
+      "citations": 680,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.1c01089"
     },
     {
@@ -406,7 +406,7 @@
     {
       "title": "High-Energy Ni-Rich Li[Ni x Co y Mn 1 –x–y]O 2 Cathodes via Compositional Partitioning for Next-Generation Electric Vehicles",
       "year": 2017,
-      "citations": 259,
+      "citations": 260,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b04047"
     },
     {
