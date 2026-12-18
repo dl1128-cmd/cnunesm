@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T21:34:17Z",
+  "updated_at": "2026-12-18T21:21:52Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18132,
-  "citations_recent5y": 14668,
+  "citations_total": 18154,
+  "citations_recent5y": 14690,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -33,7 +33,7 @@
     },
     {
       "year": 2023,
-      "count": 2674
+      "count": 2678
     },
     {
       "year": 2024,
@@ -41,11 +41,11 @@
     },
     {
       "year": 2025,
-      "count": 3358
+      "count": 3360
     },
     {
       "year": 2026,
-      "count": 3184
+      "count": 3200
     }
   ],
   "papers": [
@@ -88,7 +88,7 @@
     {
       "title": "Single-Crystal vs Polycrystalline Cathodes for Lithium-Ion Batteries",
       "year": 2025,
-      "citations": 117,
+      "citations": 118,
       "scholar_link": "https://doi.org/10.1021/acs.chemrev.5c00441"
     },
     {
@@ -118,7 +118,7 @@
     {
       "title": "Near-surface reconstruction in Ni-rich layered cathodes for high-performance lithium-ion batteries",
       "year": 2023,
-      "citations": 302,
+      "citations": 303,
       "scholar_link": "https://doi.org/10.1038/s41560-023-01403-8"
     },
     {
@@ -196,7 +196,7 @@
     {
       "title": "Capacity Fading Mechanisms in Ni-Rich Single-Crystal NCM Cathodes",
       "year": 2021,
-      "citations": 680,
+      "citations": 682,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.1c01089"
     },
     {
@@ -214,7 +214,7 @@
     {
       "title": "Optimized Ni‐Rich NCMA Cathode for Electric Vehicle Batteries",
       "year": 2021,
-      "citations": 136,
+      "citations": 137,
       "scholar_link": "https://doi.org/10.1002/aenm.202003767"
     },
     {
@@ -244,13 +244,13 @@
     {
       "title": "Beyond Doping and Coating: Prospective Strategies for Stable High-Capacity Layered Ni-Rich Cathodes",
       "year": 2020,
-      "citations": 521,
+      "citations": 522,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.0c00191"
     },
     {
       "title": "A highly stabilized Ni-rich NCA cathode for high-energy lithium-ion batteries",
       "year": 2020,
-      "citations": 274,
+      "citations": 275,
       "scholar_link": "https://doi.org/10.1016/j.mattod.2020.01.019"
     },
     {
@@ -262,7 +262,7 @@
     {
       "title": "New Class of Ni‐Rich Cathode Materials Li[NixCoyB1−x−y]O2 for Next Lithium Batteries",
       "year": 2020,
-      "citations": 179,
+      "citations": 180,
       "scholar_link": "https://doi.org/10.1002/aenm.202000495"
     },
     {
@@ -292,7 +292,7 @@
     {
       "title": "Degradation Mechanism of Ni-Enriched NCA Cathode for Lithium Batteries: Are Microcracks Really Critical?",
       "year": 2019,
-      "citations": 451,
+      "citations": 452,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.9b00733"
     },
     {
@@ -316,7 +316,7 @@
     {
       "title": "Tungsten doping for stabilization of Li[Ni0.90Co0.05Mn0.05]O2 cathode for Li-ion battery at high voltage",
       "year": 2019,
-      "citations": 199,
+      "citations": 200,
       "scholar_link": "https://doi.org/10.1016/j.jpowsour.2019.227242"
     },
     {
@@ -358,7 +358,7 @@
     {
       "title": "Capacity Fading of Ni-Rich Li[Ni x Co y Mn 1– x – y]O 2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": 2018,
-      "citations": 1739,
+      "citations": 1740,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b05269"
     },
     {
