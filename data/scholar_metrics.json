@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T20:50:34Z",
+  "updated_at": "2026-12-21T23:52:14Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18228,
-  "citations_recent5y": 14764,
+  "citations_total": 18234,
+  "citations_recent5y": 14770,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -37,15 +37,15 @@
     },
     {
       "year": 2024,
-      "count": 3180
+      "count": 3182
     },
     {
       "year": 2025,
-      "count": 3372
+      "count": 3374
     },
     {
       "year": 2026,
-      "count": 3238
+      "count": 3240
     }
   ],
   "papers": [
@@ -196,13 +196,13 @@
     {
       "title": "Capacity Fading Mechanisms in Ni-Rich Single-Crystal NCM Cathodes",
       "year": 2021,
-      "citations": 684,
+      "citations": 685,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.1c01089"
     },
     {
       "title": "Reducing cobalt from lithium-ion batteries for the electric vehicle era",
       "year": 2021,
-      "citations": 363,
+      "citations": 364,
       "scholar_link": "https://doi.org/10.1039/d0ee03581e"
     },
     {
@@ -358,7 +358,7 @@
     {
       "title": "Capacity Fading of Ni-Rich Li[Ni x Co y Mn 1– x – y]O 2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": 2018,
-      "citations": 1746,
+      "citations": 1747,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b05269"
     },
     {
