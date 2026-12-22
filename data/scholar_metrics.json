@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T23:52:14Z",
+  "updated_at": "2026-12-22T22:34:30Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18234,
-  "citations_recent5y": 14770,
+  "citations_total": 18238,
+  "citations_recent5y": 14774,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -41,11 +41,11 @@
     },
     {
       "year": 2025,
-      "count": 3374
+      "count": 3376
     },
     {
       "year": 2026,
-      "count": 3240
+      "count": 3242
     }
   ],
   "papers": [
@@ -292,7 +292,7 @@
     {
       "title": "Degradation Mechanism of Ni-Enriched NCA Cathode for Lithium Batteries: Are Microcracks Really Critical?",
       "year": 2019,
-      "citations": 454,
+      "citations": 455,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.9b00733"
     },
     {
@@ -358,7 +358,7 @@
     {
       "title": "Capacity Fading of Ni-Rich Li[Ni x Co y Mn 1– x – y]O 2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": 2018,
-      "citations": 1747,
+      "citations": 1748,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b05269"
     },
     {
