@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22T22:34:30Z",
+  "updated_at": "2026-12-23T22:21:30Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18238,
-  "citations_recent5y": 14774,
+  "citations_total": 18246,
+  "citations_recent5y": 14782,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -33,7 +33,7 @@
     },
     {
       "year": 2023,
-      "count": 2678
+      "count": 2680
     },
     {
       "year": 2024,
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3242
+      "count": 3248
     }
   ],
   "papers": [
@@ -88,7 +88,7 @@
     {
       "title": "Single-Crystal vs Polycrystalline Cathodes for Lithium-Ion Batteries",
       "year": 2025,
-      "citations": 119,
+      "citations": 120,
       "scholar_link": "https://doi.org/10.1021/acs.chemrev.5c00441"
     },
     {
@@ -218,16 +218,16 @@
       "scholar_link": "https://doi.org/10.1002/aenm.202003767"
     },
     {
+      "title": "High-performance Ni-rich Li[Ni 0.9– x Co 0.1 Al x]O 2 cathodes via multi-stage microstructural tailoring from hydroxide precursor to the lithiated oxide",
+      "year": 2021,
+      "citations": 114,
+      "scholar_link": "https://doi.org/10.1039/d1ee01773j"
+    },
+    {
       "title": "High-Energy Cathodes via Precision Microstructure Tailoring for Next-Generation Electric Vehicles",
       "year": 2021,
       "citations": 114,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.1c02281"
-    },
-    {
-      "title": "High-performance Ni-rich Li[Ni 0.9– x Co 0.1 Al x]O 2 cathodes via multi-stage microstructural tailoring from hydroxide precursor to the lithiated oxide",
-      "year": 2021,
-      "citations": 113,
-      "scholar_link": "https://doi.org/10.1039/d1ee01773j"
     },
     {
       "title": "Enhanced Cycling Stability of O3-Type Na[Ni 0.5 Mn 0.5]O 2 Cathode through Sn Addition for Sodium-Ion Batteries",
@@ -358,7 +358,7 @@
     {
       "title": "Capacity Fading of Ni-Rich Li[Ni x Co y Mn 1– x – y]O 2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": 2018,
-      "citations": 1748,
+      "citations": 1749,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b05269"
     },
     {
@@ -406,7 +406,7 @@
     {
       "title": "High-Energy Ni-Rich Li[Ni x Co y Mn 1 –x–y]O 2 Cathodes via Compositional Partitioning for Next-Generation Electric Vehicles",
       "year": 2017,
-      "citations": 260,
+      "citations": 261,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b04047"
     },
     {
