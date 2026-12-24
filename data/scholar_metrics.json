@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23T22:21:30Z",
+  "updated_at": "2026-12-24T22:16:08Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18246,
-  "citations_recent5y": 14782,
+  "citations_total": 18256,
+  "citations_recent5y": 14790,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -25,7 +25,7 @@
     },
     {
       "year": 2021,
-      "count": 1696
+      "count": 1698
     },
     {
       "year": 2022,
@@ -37,7 +37,7 @@
     },
     {
       "year": 2024,
-      "count": 3182
+      "count": 3184
     },
     {
       "year": 2025,
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3248
+      "count": 3254
     }
   ],
   "papers": [
@@ -118,13 +118,13 @@
     {
       "title": "Near-surface reconstruction in Ni-rich layered cathodes for high-performance lithium-ion batteries",
       "year": 2023,
-      "citations": 304,
+      "citations": 305,
       "scholar_link": "https://doi.org/10.1038/s41560-023-01403-8"
     },
     {
       "title": "Ni-rich layered cathodes for lithium-ion batteries: From challenges to the future",
       "year": 2023,
-      "citations": 300,
+      "citations": 301,
       "scholar_link": "https://doi.org/10.1016/j.ensm.2023.102969"
     },
     {
@@ -304,7 +304,7 @@
     {
       "title": "Suppressing detrimental phase transitions via tungsten doping of LiNiO 2 cathode for next-generation lithium-ion batteries",
       "year": 2019,
-      "citations": 281,
+      "citations": 282,
       "scholar_link": "https://doi.org/10.1039/c9ta06402h"
     },
     {
@@ -358,7 +358,7 @@
     {
       "title": "Capacity Fading of Ni-Rich Li[Ni x Co y Mn 1– x – y]O 2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": 2018,
-      "citations": 1749,
+      "citations": 1750,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b05269"
     },
     {
@@ -406,7 +406,7 @@
     {
       "title": "High-Energy Ni-Rich Li[Ni x Co y Mn 1 –x–y]O 2 Cathodes via Compositional Partitioning for Next-Generation Electric Vehicles",
       "year": 2017,
-      "citations": 261,
+      "citations": 262,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b04047"
     },
     {
