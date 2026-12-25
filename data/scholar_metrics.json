@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24T22:16:08Z",
+  "updated_at": "2026-12-25T22:15:37Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18256,
-  "citations_recent5y": 14790,
+  "citations_total": 18262,
+  "citations_recent5y": 14796,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3254
+      "count": 3260
     }
   ],
   "papers": [
@@ -118,13 +118,13 @@
     {
       "title": "Near-surface reconstruction in Ni-rich layered cathodes for high-performance lithium-ion batteries",
       "year": 2023,
-      "citations": 305,
+      "citations": 307,
       "scholar_link": "https://doi.org/10.1038/s41560-023-01403-8"
     },
     {
       "title": "Ni-rich layered cathodes for lithium-ion batteries: From challenges to the future",
       "year": 2023,
-      "citations": 301,
+      "citations": 302,
       "scholar_link": "https://doi.org/10.1016/j.ensm.2023.102969"
     },
     {
