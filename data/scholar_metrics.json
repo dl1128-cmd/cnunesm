@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T22:15:37Z",
+  "updated_at": "2026-12-26T21:08:59Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18262,
-  "citations_recent5y": 14796,
+  "citations_total": 18268,
+  "citations_recent5y": 14802,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3260
+      "count": 3266
     }
   ],
   "papers": [
@@ -118,7 +118,7 @@
     {
       "title": "Near-surface reconstruction in Ni-rich layered cathodes for high-performance lithium-ion batteries",
       "year": 2023,
-      "citations": 307,
+      "citations": 308,
       "scholar_link": "https://doi.org/10.1038/s41560-023-01403-8"
     },
     {
@@ -130,7 +130,7 @@
     {
       "title": "Long-Lasting Ni-Rich NCMA Cathodes via Simultaneous Microstructural Refinement and Surface Modification",
       "year": 2023,
-      "citations": 141,
+      "citations": 142,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.3c00083"
     },
     {
@@ -218,16 +218,16 @@
       "scholar_link": "https://doi.org/10.1002/aenm.202003767"
     },
     {
+      "title": "High-Energy Cathodes via Precision Microstructure Tailoring for Next-Generation Electric Vehicles",
+      "year": 2021,
+      "citations": 115,
+      "scholar_link": "https://doi.org/10.1021/acsenergylett.1c02281"
+    },
+    {
       "title": "High-performance Ni-rich Li[Ni 0.9– x Co 0.1 Al x]O 2 cathodes via multi-stage microstructural tailoring from hydroxide precursor to the lithiated oxide",
       "year": 2021,
       "citations": 114,
       "scholar_link": "https://doi.org/10.1039/d1ee01773j"
-    },
-    {
-      "title": "High-Energy Cathodes via Precision Microstructure Tailoring for Next-Generation Electric Vehicles",
-      "year": 2021,
-      "citations": 114,
-      "scholar_link": "https://doi.org/10.1021/acsenergylett.1c02281"
     },
     {
       "title": "Enhanced Cycling Stability of O3-Type Na[Ni 0.5 Mn 0.5]O 2 Cathode through Sn Addition for Sodium-Ion Batteries",
