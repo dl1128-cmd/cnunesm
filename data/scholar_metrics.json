@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T22:54:15Z",
+  "updated_at": "2026-12-30T23:02:00Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18276,
-  "citations_recent5y": 14810,
+  "citations_total": 18278,
+  "citations_recent5y": 14812,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3274
+      "count": 3276
     }
   ],
   "papers": [
@@ -196,7 +196,7 @@
     {
       "title": "Capacity Fading Mechanisms in Ni-Rich Single-Crystal NCM Cathodes",
       "year": 2021,
-      "citations": 685,
+      "citations": 686,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.1c01089"
     },
     {
