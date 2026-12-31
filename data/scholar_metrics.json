@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30T23:02:00Z",
+  "updated_at": "2026-12-31T22:54:39Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18278,
-  "citations_recent5y": 14812,
+  "citations_total": 18282,
+  "citations_recent5y": 14816,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -45,7 +45,7 @@
     },
     {
       "year": 2026,
-      "count": 3276
+      "count": 3280
     }
   ],
   "papers": [
@@ -124,7 +124,7 @@
     {
       "title": "Ni-rich layered cathodes for lithium-ion batteries: From challenges to the future",
       "year": 2023,
-      "citations": 302,
+      "citations": 303,
       "scholar_link": "https://doi.org/10.1016/j.ensm.2023.102969"
     },
     {
@@ -292,7 +292,7 @@
     {
       "title": "Degradation Mechanism of Ni-Enriched NCA Cathode for Lithium Batteries: Are Microcracks Really Critical?",
       "year": 2019,
-      "citations": 455,
+      "citations": 456,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.9b00733"
     },
     {
