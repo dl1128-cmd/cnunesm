@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31T22:54:39Z",
+  "updated_at": "2027-01-01T22:57:59Z",
   "user_id": "",
   "openalex_id": "A5112620578,A5035439306",
-  "citations_total": 18282,
-  "citations_recent5y": 14816,
+  "citations_total": 18318,
+  "citations_recent5y": 12556,
   "h_index": 35,
   "i10_index": 39,
   "citations_history": [
@@ -33,7 +33,7 @@
     },
     {
       "year": 2023,
-      "count": 2680
+      "count": 2682
     },
     {
       "year": 2024,
@@ -45,7 +45,11 @@
     },
     {
       "year": 2026,
-      "count": 3280
+      "count": 3294
+    },
+    {
+      "year": 2027,
+      "count": 20
     }
   ],
   "papers": [
@@ -88,13 +92,13 @@
     {
       "title": "Single-Crystal vs Polycrystalline Cathodes for Lithium-Ion Batteries",
       "year": 2025,
-      "citations": 121,
+      "citations": 122,
       "scholar_link": "https://doi.org/10.1021/acs.chemrev.5c00441"
     },
     {
       "title": "Ni-Rich Li[Ni x Mn y Co 1– x – y]O 2 Single Crystals as Superior Fast Charge Cathodes for Lithium-Ion Batteries",
       "year": 2025,
-      "citations": 27,
+      "citations": 28,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.5c00736"
     },
     {
@@ -106,7 +110,7 @@
     {
       "title": "Nano-rods in Ni-rich layered cathodes for practical batteries",
       "year": 2024,
-      "citations": 118,
+      "citations": 119,
       "scholar_link": "https://doi.org/10.1039/d3cs01110k"
     },
     {
@@ -118,13 +122,13 @@
     {
       "title": "Near-surface reconstruction in Ni-rich layered cathodes for high-performance lithium-ion batteries",
       "year": 2023,
-      "citations": 308,
+      "citations": 309,
       "scholar_link": "https://doi.org/10.1038/s41560-023-01403-8"
     },
     {
       "title": "Ni-rich layered cathodes for lithium-ion batteries: From challenges to the future",
       "year": 2023,
-      "citations": 303,
+      "citations": 306,
       "scholar_link": "https://doi.org/10.1016/j.ensm.2023.102969"
     },
     {
@@ -154,7 +158,7 @@
     {
       "title": "Morphology-Dependent Battery Performance of Ni-Rich Layered Cathodes: Single-Crystal versus Refined Polycrystal",
       "year": 2022,
-      "citations": 123,
+      "citations": 125,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.2c01670"
     },
     {
@@ -166,7 +170,7 @@
     {
       "title": "Intrinsic weaknesses of Co-free Ni–Mn layered cathodes for electric vehicles",
       "year": 2022,
-      "citations": 60,
+      "citations": 61,
       "scholar_link": "https://doi.org/10.1016/j.mattod.2022.03.005"
     },
     {
@@ -196,7 +200,7 @@
     {
       "title": "Capacity Fading Mechanisms in Ni-Rich Single-Crystal NCM Cathodes",
       "year": 2021,
-      "citations": 686,
+      "citations": 690,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.1c01089"
     },
     {
@@ -244,7 +248,7 @@
     {
       "title": "Beyond Doping and Coating: Prospective Strategies for Stable High-Capacity Layered Ni-Rich Cathodes",
       "year": 2020,
-      "citations": 523,
+      "citations": 524,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.0c00191"
     },
     {
@@ -256,7 +260,7 @@
     {
       "title": "Understanding the Capacity Fading Mechanisms of O3‐Type Na[Ni0.5Mn0.5]O2 Cathode for Sodium‐Ion Batteries",
       "year": 2020,
-      "citations": 204,
+      "citations": 205,
       "scholar_link": "https://doi.org/10.1002/aenm.202001609"
     },
     {
@@ -292,7 +296,7 @@
     {
       "title": "Degradation Mechanism of Ni-Enriched NCA Cathode for Lithium Batteries: Are Microcracks Really Critical?",
       "year": 2019,
-      "citations": 456,
+      "citations": 457,
       "scholar_link": "https://doi.org/10.1021/acsenergylett.9b00733"
     },
     {
@@ -358,7 +362,7 @@
     {
       "title": "Capacity Fading of Ni-Rich Li[Ni x Co y Mn 1– x – y]O 2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": 2018,
-      "citations": 1751,
+      "citations": 1752,
       "scholar_link": "https://doi.org/10.1021/acs.chemmater.7b05269"
     },
     {
